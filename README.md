@@ -1,4 +1,4 @@
-# christmas special
+# Christmas Special: PLAY WITH THE SNOW (as real snow is gone due to global warming :) )
 
 [Draw in the snow](https://jiayuelliesu.github.io/christmas-special/)
 
