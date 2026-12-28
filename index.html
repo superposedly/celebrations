@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Big 2027! · Ellie Su</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#080b18;color:#ccc4bc;font:13px monospace;overflow:hidden}
+canvas{display:block;touch-action:none;cursor:crosshair}
+footer{display:flex;align-items:center;gap:1.6em;padding:0 3%;height:58px}
+span{margin-right:auto}
+button,a{color:#ffe5c4;font:inherit;border:none;background:none;cursor:pointer;padding:12px 0;text-decoration:none}
+button:hover,a:hover{color:#ff8657}
+input{width:min(40vw,24em);font:inherit;color:white;background:transparent;border:none;border-bottom:1px solid}
+@media(max-width:770px){footer{font-size:12px;gap:1em;flex-wrap:wrap;justify-content:space-between;height:88px;padding:8px 5%;row-gap:0}span{width:100%;font-size:min(3.25vw,12px)}}
+</style>
+<main></main>
+<footer>
+<span id="hint">tap to launch · hold for more · drag to draw</span>
+<input hidden maxlength="14" aria-label="Firework message" placeholder="your message">
+<button id="write">write</button>
+<button id="finale">finale</button>
+<button id="replay">replay</button>
+<button id="pause">pause</button>
+<a href="christmas2026special/">snow</a>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/p5@1.11.3/lib/p5.min.js"></script>
+<script src="fireworks.js"></script>
+</html>
